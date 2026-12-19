@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Maryland Gazette</title>
+  <link rel="stylesheet" href="hamProjstyle.css" />
+</head>
+
+<body>
+
+<div id="title_card">
+  <h1>The Maryland Gazette</h1>
+</div>
+
+<div id="subheading">
+  <p style="margin: 0;">Publisher: Anne Catherine Hoof Green • Annapolis, June 1769</p>
+</div>
+
+<div class="main_box">
+  <div id="Nav">
+    <nav class="nav_bar">
+      <ul>
+        <li><a href="#">Local News</a></li>
+        <li><a href="#">Revolution</a></li>
+        <li><a href="#">Announcements</a></li>
+        <li><a href="#">Misc.</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div id="featured">
+    <div class="featured_item">
+
+      <div id="featured_item1">
+        <img src="lettercover1.jpg" alt="Letters from a Farmer in Pennsylvania cover" />
+        <p style="margin: 0;"><a href="LetterspageHP.html">Letters from a Farmer in Pennsylvania</a></p>
+      </div>
+
+      <div id="featured_item2">
+        <img src="may1774.jpeg" alt="Annapolis Resolutions and London Intelligence" />
+        <p style="margin: 0;"><a href="may1774.html">Annapolis Resolutions + London Intelligence</a></p>
+      </div>
+
+      <div id="featured_item3">
+        <img src="intolerablehp.jpeg" alt="Intolerable Acts" />
+        <p style="margin: 0;"><a href="oct1774hp.html">Intolerable Acts</a></p>
+      </div>
+
+      <div id="featured_item4">
+        <img src="feature_filler.jpg" alt="Announcements" />
+        <p style="margin: 0;"><a href="#">Announcements</a></p>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="about">
+    <h2>About the Publisher</h2>
+    <img src="hp_green_portrait.jpg" alt="Anne Catherine Hoof Green Portrait">
+    <p><strong>Date:</strong> June 1769</p>
+    <p>
+      My name is Anne Catherine Hoof Green and I am the publisher of this blog. I am originally from the Netherlands. I met my husband, Jonas Green, after immigrating to America.
+      I have fourteen lovely children, eight of whom have passed away. My son William is a co-publisher of my blog. He has been a great help with this blog, as my husband, who used
+      to run <em>The Maryland Gazette</em>, passed away.
+    </p>
+    <p>
+      Before taking over <em>The Maryland Gazette</em>, I peddled chocolate and coffee throughout town and had Jonas advertise my sale of these goods in the paper. I have dealt
+      with my fair share of grief throughout my lifetime, but I've found that publishing in <em>The Maryland Gazette</em> keeps me grounded.
+      I've helped with this newspaper even before my husband Jonas passed away. His death not only took a toll on me emotionally, but also financially, with having to independently care for our
+      children as well as pay all of the debt he left behind.
+    </p>
+    <p>
+      One of the highlights of being a part of <em>The Maryland Gazette</em> has been earning a printing contract with the government of
+      Maryland in my own name back in June 1768. Despite the adversity I have been through, I am incredibly proud to be recognized for my work as a printer by the Maryland General Assembly. Being a woman printer
+      in the colony of Maryland, and now receiving the same pay and contract as my late husband, is a very rare feat.
+      Despite all of the adversity I have encountered, I hope to inspire other women to pursue their passions despite societal norms.
+    </p>
+    <p><strong>[Click Here For Audio]</strong></p>
+  </div>
+
+  <div id="side_panel">
+    <span class="fun_fact_badge">1769 Print Shop Trivia</span>
+    <h2>Fun Facts</h2>
+
+    <div class="fun_fact_card">
+      <p id="fact_text" style="margin: 0;">
+        After her husband Jonas died in 1767, Anne Catherine Hoof Green became one of the very few women in the American colonies to run a major newspaper and hold an official government printing contract.
+      </p>
+    </div>
+
+    <div class="fun_fact_controls">
+      <button type="button" class="gazette_btn" onclick="nextFact()">Next Fun Fact →</button>
+      <span class="fact_counter" id="fact_counter">1 of 5</span>
+    </div>
+  </div>
+</div>
+
+<div id="footer">
+  <a href="#">Sources</a>
+</div>
+
+<script>
+  const gazetteFacts = [
+    "After her husband Jonas died in 1767, Anne Catherine Hoof Green became one of the very few women in the American colonies to run a major newspaper and hold an official government printing contract.",
+    "The Greens operated their printing press right out of their family home in Annapolis.",
+    "After Anne passed away in 1775, her sons continued publishing The Maryland Gazette.",
+    "Founded in 1727 and revived in 1745, The Maryland Gazette was one of the oldest and most influential newspapers in colonial America.",
+    "Besides printing the weekly paper, Anne was appointed official Printer to the Province of Maryland, producing bound volumes of colonial laws and legislative proceedings."
+  ];
+
+  let currentFactIndex = 0;
+
+  function nextFact() {
+    currentFactIndex = (currentFactIndex + 1) % gazetteFacts.length;
+    document.getElementById("fact_text").textContent = gazetteFacts[currentFactIndex];
+    document.getElementById("fact_counter").textContent = (currentFactIndex + 1) + " of " + gazetteFacts.length;
+  }
+</script>
+
+</body>
+</html>
